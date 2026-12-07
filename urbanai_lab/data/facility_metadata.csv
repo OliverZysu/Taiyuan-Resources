@@ -1,0 +1,11 @@
+﻿facility_name,facility_type,community,capacity
+Central_Gym,gym,Central,40
+Central_Pool,pool,Central,25
+East_Court,court,East,20
+East_Studio,studio,East,18
+West_Gym,gym,West,35
+West_Park_Field,park,West,30
+North_Court,court,North,22
+Riverside_Studio,studio,Riverside,16
+Riverside_Pool,pool,Riverside,20
+South_Gym,gym,South,38

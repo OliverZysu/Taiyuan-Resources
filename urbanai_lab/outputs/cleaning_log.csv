@@ -1,0 +1,7 @@
+﻿dataset,step,rule,reason,possible_bias
+bike,parse datetime,convert started_at and ended_at,enable hour and duration calculations,invalid strings become NaT
+bike,drop missing stations,remove rows without start/end station,required for station flow,may underrepresent problematic stations
+bike,drop duplicate ride_id,keep first record,avoid double counting,assumes first record is valid
+bike,duration 1–120 min,remove negative and extreme durations,baseline quality rule,may remove legitimate long trips
+service,keep open requests,closed_date may be missing,open status is meaningful,response time unavailable until closed
+service,negative response -> NaN,closed before created is invalid,avoid impossible durations,record remains for count analysis
